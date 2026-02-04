@@ -1,2 +1,9 @@
 # frontend-practice
-Beginner frontend projects using HTML, CSS and JavaScript
+This repository contains my beginner frontend projects
+## Technology Used
+-HTML
+-CSS
+-JavaScript
+
+## Purpose
+Learning web development and improving UI skills.
